@@ -4,7 +4,7 @@
 
 * [Introduction](https://github.com/emheyd/CollectiveSpace/wiki/1.0-Introduction)
 * [Context](https://github.com/emheyd/CollectiveSpace/wiki/2.0-Context)
-* [The App and Business requirements](https://github.com/emheyd/CollectiveSpace/wiki/3.0-App-&-The-Business-Requirements)
+* [The App and Business requirements](https://github.com/emheyd/CollectiveSpace/wiki/3.0-The-App-&-The-Business-Requirements)
 * [Product & Technical requirements ](https://github.com/emheyd/CollectiveSpace/wiki/4.0-Product-&-Technical-Requirements)
 * [Assumptions & Constrains ](https://github.com/emheyd/CollectiveSpace/wiki/5.0-Assumptions-&-Constraints)
 * [Timeline & Milestones](https://github.com/emheyd/CollectiveSpace/wiki/6.0-Timeline-&-Milestones)
